@@ -32,9 +32,9 @@ end
 %     dim = 2;
 % end
 
-if dim < 1 || dim > 2
-    error( '''dim'' can only have the value ''1'' or ''2''')
-end
+% if dim < 1 || dim > 2
+%     error( '''dim'' can only have the value ''1'' or ''2''')
+% end
 
 x( isnan(x)) = Inf;
 if opt == 1
